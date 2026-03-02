@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Tailwind Card Gallery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 min-h-screen p-6 lg:p-12 text-slate-900">
+
+    <div class="max-w-6xl mx-auto space-y-16">
+        
+        <header class="text-center space-y-4">
+            <h1 class="text-4xl font-extrabold tracking-tight lg:text-5xl">Responsive Card Library</h1>
+            <p class="text-slate-500 max-w-2xl mx-auto">A collection of beautiful, production-ready card designs built with Tailwind CSS. Fully responsive and accessible.</p>
+        </header>
+
+        <!-- Section 1: Classic Grid & Glassmorphism -->
+        <section>
+            <div class="flex items-center space-x-4 mb-8">
+                <span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs font-bold rounded-full">GRID LAYOUTS</span>
+                <div class="h-px bg-slate-200 flex-1"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Blog Style Card -->
+                <div class="group bg-white rounded-[2rem] overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-slate-100">
+                    <div class="relative h-60 overflow-hidden">
+                        <img src="https://i.pravatar.cc/150?u=design" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+                        <span class="absolute bottom-4 left-4 bg-white/20 backdrop-blur-md text-white text-xs font-bold px-3 py-1 rounded-full border border-white/30">INTERIOR</span>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex items-center text-slate-400 text-xs font-medium mb-3">
+                            <span>MARCH 12, 2024</span>
+                            <span class="mx-2">•</span>
+                            <span>5 MIN READ</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-slate-800 mb-3 group-hover:text-blue-600 transition-colors">Minimalism in Design</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed mb-6">How simple spaces and curated objects can transform your daily productivity and mental clarity.</p>
+                        <a href="#" class="inline-flex items-center text-blue-600 font-bold text-sm hover:underline">
+                            Read Article 
+                            <svg class="w-4 h-4 ml-1 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Glassmorphism Promotion Card -->
+                <div class="relative group bg-indigo-600 rounded-[2rem] p-8 text-white overflow-hidden shadow-xl">
+                    <div class="absolute -right-20 -top-20 w-64 h-64 bg-white/10 rounded-full blur-3xl group-hover:bg-white/20 transition-colors duration-700"></div>
+                    <div class="relative z-10 flex flex-col h-full">
+                        <div class="mb-auto">
+                            <div class="w-14 h-14 bg-white/10 backdrop-blur-xl rounded-2xl flex items-center justify-center mb-6 border border-white/20">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                            </div>
+                            <h3 class="text-3xl font-extrabold mb-4 leading-tight">Pro Features<br/>Unlocked.</h3>
+                            <ul class="space-y-3 text-indigo-100 font-medium">
+                                <li class="flex items-center"><svg class="w-5 h-5 mr-2 text-indigo-300" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg> Unlimited Projects</li>
+                                <li class="flex items-center"><svg class="w-5 h-5 mr-2 text-indigo-300" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg> Cloud Syncing</li>
+                            </ul>
+                        </div>
+                        <button class="mt-8 w-full py-4 bg-white text-indigo-600 rounded-2xl font-bold hover:shadow-2xl hover:bg-slate-50 transition-all active:scale-95">Go Premium</button>
+                    </div>
+                </div>
+
+                <!-- Minimalist Profile Card -->
+                <div class="bg-white rounded-[2rem] p-2 border border-slate-100 shadow-sm hover:border-blue-200 transition-all flex flex-col text-center">
+                    <div class="bg-slate-50 rounded-2xl py-12 flex flex-col items-center">
+                        <div class="relative mb-4">
+                            <img src="https://i.pravatar.cc/150?u=design" class="w-24 h-24 rounded-full border-4 border-white shadow-md" />
+                            <div class="absolute bottom-0 right-0 w-6 h-6 bg-green-500 border-4 border-white rounded-full"></div>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-800">Alex Rivers</h4>
+                        <p class="text-blue-600 font-semibold text-sm">Product Designer</p>
+                    </div>
+                    <div class="p-6 grid grid-cols-3 gap-2">
+                        <div class="text-center">
+                            <p class="text-lg font-bold">12k</p>
+                            <p class="text-[10px] text-slate-400 uppercase font-bold tracking-widest">Fans</p>
+                        </div>
+                        <div class="text-center border-x border-slate-100">
+                            <p class="text-lg font-bold">84</p>
+                            <p class="text-[10px] text-slate-400 uppercase font-bold tracking-widest">Shots</p>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-lg font-bold">1.2k</p>
+                            <p class="text-[10px] text-slate-400 uppercase font-bold tracking-widest">Sales</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Horizontal News Layout -->
+        <section>
+            <div class="flex items-center space-x-4 mb-8">
+                <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs font-bold rounded-full">HORIZONTAL VIEW</span>
+                <div class="h-px bg-slate-200 flex-1"></div>
+            </div>
+
+            <div class="group flex flex-col md:flex-row bg-white rounded-[2.5rem] shadow-sm hover:shadow-2xl transition-all duration-500 overflow-hidden border border-slate-100">
+                <div class="md:w-2/5 h-72 md:h-auto overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&q=80&w=1200" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" />
+                </div>
+                <div class="md:w-3/5 p-8 md:p-14 flex flex-col justify-center">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <span class="w-12 h-0.5 bg-blue-600"></span>
+                        <span class="text-blue-600 text-xs font-black uppercase tracking-widest">Tech Insights</span>
+                    </div>
+                    <h3 class="text-3xl md:text-4xl font-extrabold text-slate-800 mb-6 leading-[1.1]">The future of remote collaboration starts here.</h3>
+                    <p class="text-slate-500 text-lg leading-relaxed mb-8">Building tools that foster connection in a distributed world isn't just about software—it's about understanding the human element of digital interaction.</p>
+                    <div class="flex items-center space-x-4">
+                        <div class="bg-slate-100 p-3 rounded-full">
+                            <svg class="w-6 h-6 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        </div>
+                        <span class="font-bold text-slate-800">Watch Case Study</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Dark Mode Product -->
+        <section>
+            <div class="flex items-center space-x-4 mb-8">
+                <span class="px-3 py-1 bg-slate-800 text-slate-200 text-xs font-bold rounded-full">DARK THEME</span>
+                <div class="h-px bg-slate-200 flex-1"></div>
+            </div>
+
+            <div class="max-w-md bg-slate-900 rounded-[3rem] p-5 shadow-2xl group border border-slate-800">
+                <div class="relative bg-slate-800 rounded-[2.5rem] h-80 flex items-center justify-center overflow-hidden mb-8">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-indigo-500/20 to-transparent"></div>
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&q=80&w=600" class="w-56 transform -rotate-12 group-hover:rotate-0 group-hover:scale-110 transition-all duration-700 drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]" />
+                    <div class="absolute top-6 right-6 flex flex-col space-y-2">
+                        <button class="w-10 h-10 bg-white/10 backdrop-blur-md rounded-full flex items-center justify-center text-white hover:bg-red-500 transition-colors">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.318l-1.318 1.318-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="px-4 pb-8">
+                    <div class="flex justify-between items-end mb-4">
+                        <div>
+                            <p class="text-indigo-400 text-xs font-bold uppercase tracking-[0.2em] mb-1">Performance</p>
+                            <h3 class="text-3xl font-bold text-white">Zoom Freak 4</h3>
+                        </div>
+                        <span class="text-2xl font-light text-slate-400">$160</span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-8">Engineered for the multidirectional player, providing ultimate traction and lightweight cushioning.</p>
+                    <button class="w-full py-5 bg-white text-slate-900 rounded-[1.5rem] font-black text-lg hover:bg-indigo-400 hover:text-white transition-all duration-300 active:scale-95 shadow-xl shadow-indigo-500/10">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
